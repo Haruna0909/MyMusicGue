@@ -24,7 +24,7 @@ function Sidebar() {
   return (
     <aside className="sidebar">
       <Link href="/" className="logo-wrap">
-        <Image src="/logo.svg" alt="MMG My Music Gue" width={160} height={120} priority unoptimized />
+        <Image src="/logo.png" alt="MMG My Music Gue" width={597} height={414} priority unoptimized />
       </Link>
       <nav>
         <div className="eyebrow nav-label">MENU UTAMA</div>
